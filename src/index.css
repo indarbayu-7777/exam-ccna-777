@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #020b18; color: #e0eeff; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+#root { min-height: 100vh; }
+* { -webkit-tap-highlight-color: transparent; }
+input, select, button { font-family: 'Inter', system-ui, sans-serif; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.02); }
+::-webkit-scrollbar-thumb { background: rgba(0,188,235,0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,188,235,0.35); }
